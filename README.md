@@ -1,5 +1,7 @@
 # Fastest Run-Length Encoder
 
+[![make.fun bounty](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
+[![make.fun rank](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58/IqbalRebel21/musecloe-rle-final-20261223/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
 [![reward](https://make.fun/badge/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58/IqbalRebel21/musecloe-rle-final-20261223/reward.svg)](https://make.fun/competitions/u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58)
 
 `main.py` reads the one input line from `/input/<id>.in` (1 to 900,000
